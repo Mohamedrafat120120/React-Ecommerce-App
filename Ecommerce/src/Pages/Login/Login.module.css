@@ -1,0 +1,15 @@
+.container{
+    width: 30%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 5px 0px 50px rgba(128, 128, 128, 0.507);
+    margin-top: 150px;
+    margin-bottom: 200px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+.login_title{
+    text-align: center;
+    font-size: 60px;
+    padding-top: 50px;
+}
