@@ -2,6 +2,9 @@ import React from 'react'
 import first from '../../assets/images/produce_technology.webp'
 import seconed from '../../assets/images/AdobeStock_210933375-1200x801.jpeg'
 import third from '../../assets/images/0_Unrecognizable-woman-marvels-at-grocery-bread-selection.avif'
+
+
+
 export const HomePage = () => {
   return (
     <>
@@ -10,30 +13,30 @@ export const HomePage = () => {
     
     
     
-    <div id="carouselExample" class="carousel slide container mt-20 mb-20 "  data-bs-ride="carousel" data-bs-interval="2000">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <div id="carouselExample" className="carousel slide container mt-10 mb-10   "  data-bs-ride="carousel" data-bs-interval="2000">
+  <div className="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" className="active" aria-current="true" aria-label="Slide 1"></button>
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
   </div>
-  <div class="carousel-inner ">
-    <div class="carousel-item active ">
-      <img src={first} class="d-block rounded-ls" alt="..."/>
+  <div className="carousel-inner  ">
+    <div className="carousel-item active ">
+      <img src={first} classNameName="d-block " alt="..."/>
     </div>
-    <div class="carousel-item">
-      <img src={seconed} class="d-block " alt="..."/>
+    <div className="carousel-item  ">
+      <img src={seconed} className="d-block " alt="..."/>
     </div>
-    <div class="carousel-item">
-      <img src={third} class="d-block " alt="..."/>
+    <div className="carousel-item ">
+      <img src={third} className="d-block   " alt="..."/>
     </div>
   </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
+  <button className="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span className="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span className="visually-hidden">Previous</span>
   </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
+  <button className="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span className="carousel-control-next-icon" aria-hidden="true"></span>
+    <span className="visually-hidden">Next</span>
   </button>
 </div></>
   )

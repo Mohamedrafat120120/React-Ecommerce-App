@@ -23,7 +23,7 @@ export const Login = () => {
     <input type="checkbox" class="form-check-input" id="exampleCheck1"/>
     <label class="form-check-label" for="exampleCheck1 ">Saved Data </label>
   </div><br/>
-  <button type="submit" class="btn btn-primary">Submit</button>
+  <button type="submit" class="btn text-warning bg-dark">Login</button>
 </form>
     </div>
     </>

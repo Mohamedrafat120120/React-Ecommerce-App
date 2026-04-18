@@ -19,6 +19,7 @@ export const BrandsPage = () => {
         <p>Loading...</p>
       ) : (
         brands.map((b, index) => (
+           
           <h3 key={index}>{b}</h3>
         ))
       )}

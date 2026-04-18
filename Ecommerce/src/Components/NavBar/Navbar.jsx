@@ -28,10 +28,14 @@ export const Navbar = () => {
     <Link className="nav-link text-warning-emphasis fs-5 link-light"  to='/brands'>Brands</Link>
   </li>
 </ul>
-  <ul className="nav  ">
+  <ul className="nav grid gap-4 ">
   <li className="nav-item">
     <Link className="nav-link active text-warning-emphasis fs-5 bg-light rounded link-secondary
  " aria-current="page"  to='/login'>Login</Link>
+  </li>
+  <li className="nav-item">
+    <Link className="nav-link active text-warning-emphasis fs-5 bg-light rounded link-secondary
+ " aria-current="page"  to='/register'>Register</Link>
   </li>
 
 

@@ -19,6 +19,7 @@ useEffect(()=>{
             products.map(product=>
               <div className='  '>
                      <div key={product.id} className='grid gap-6 mt-8'>
+                      <img src={product.thumbnail}/>
                       <h1>{product.title}</h1>
                       <h3>{product.description}</h3>
                       <h4>Category:{product.category}</h4>

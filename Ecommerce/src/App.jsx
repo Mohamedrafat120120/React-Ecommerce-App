@@ -14,6 +14,7 @@ import  {ProductDetails} from './Pages/ProductDetails/ProductDetails'
 import  {Products} from './Pages/Products/Products'
 import  {Categories} from './Pages/Categories/Categories'
 import  {BrandsPage} from './Pages/BrandsPage/BrandsPage'
+import { Register } from "./Pages/Registration/Register";
 function App() {
   return (
     <>
@@ -22,8 +23,9 @@ function App() {
         <Navbar></Navbar>
 
           <Routes>
+            <Route path="/register" element={<Register />}  />
             <Route path="/login" element={<Login />}  />
-            <Route path="/" element={<HomePage />} index />
+            <Route path="/" element={<HomePage/>} index />
             <Route path="/products" element={<Products />} />
             <Route path="/productdetails/:id" element={<ProductDetails />} />
             <Route path="/cartpage" element={<CartPage />} />
