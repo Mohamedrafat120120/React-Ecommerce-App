@@ -5,8 +5,8 @@ import basket from '../../assets/images/yellow-shopping-cart-icon-lg.png'
 export const Navbar = () => {
   return (
     <>
-<nav  className="navbar bg-dark border-bottom border-body w-100 p-3 " data-bs-theme="dark">
-  <div className="container-fluid">
+<nav  className="navbar bg-dark border-bottom border-body w-100  position-fixed top-0 z-3 " data-bs-theme="dark">
+  <div className="container-fluid ">
     
     <Link className="navbar-brand fs-1 d-flex gap-2" to='/' >
     <img src={basket} alt='logo' width='50px'/>

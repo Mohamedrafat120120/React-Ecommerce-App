@@ -1,7 +1,12 @@
-import React from 'react'
+import React, { createContext, useContext } from 'react'
 
-export const Cart = () => {
+const cart=createContext()
+export const CartProvider = ({childern}) => {
+  
   return (
-    <div>Cart</div>
+    <>
+    
+    <cart.Provider values={}>{childern}</cart.Provider>
+    </>
   )
 }

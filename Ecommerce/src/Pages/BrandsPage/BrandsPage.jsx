@@ -14,7 +14,7 @@ export const BrandsPage = () => {
 
   return (
     <>
-      <div className='container grid grid-cols-4  gap-8 mt-8'>
+      <div className='container grid grid-cols-4  gap-8 mt-30 mb-30'>
       {is_loading ? (
         <p>Loading...</p>
       ) : (
